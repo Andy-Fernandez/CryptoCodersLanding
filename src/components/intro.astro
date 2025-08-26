@@ -3,28 +3,80 @@ import { Icon } from "astro-icon/components";
 import ContentSection from "~/components/content-section.astro";
 ---
 
-<ContentSection title="Just ship less" id="intro">
-  <Icon slot="eyebrow" name="logomark" class="size-32" />
+<ContentSection title="Nuestros Logros" id="intro">
+  <Icon slot="eyebrow" name="mdi:trophy" class="size-32" />
   <Fragment slot="lead">
-    Astro is a new kind of site builder for the
-    <span class="text-primary">modern</span> web.
-    <span class="text-primary">Lightning-fast</span>
-    performance meets <span class="text-primary">powerful</span> developer experience.
+    Hemos demostrado nuestra excelencia ganando hackathons y organizando eventos que 
+    <span class="text-primary">impulsan</span> el ecosistema blockchain en nuestra región.
+    Únete a una comunidad de <span class="text-primary">ganadores</span>.
   </Fragment>
-  <div class="grid grid-cols-1 gap-2 sm:grid-cols-2">
-    <a
-      href="https://docs.astro.build/"
-      class="flex items-center justify-center gap-3 border-2 border-current px-6 py-4"
-    >
-      <Icon name="mdi:telescope" class="size-8" />
-      <span>Read the docs</span>
-    </a>
-    <a
-      href="https://astro.new/"
-      class="flex items-center justify-center gap-3 border-2 border-current px-6 py-4"
-    >
-      <Icon name="mdi:rocket" class="size-8" />
-      <span>Try it out</span>
-    </a>
+  
+  <!-- Grid de fotos de hackathons y eventos -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl">
+    <!-- Hackathon Ganado -->
+    <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg">
+      <div class="aspect-video bg-gradient-to-br from-yellow-500 to-orange-600 flex items-center justify-center">
+        <Icon name="mdi:trophy" class="size-16 text-white" />
+      </div>
+      <div class="p-4">
+        <h3 class="font-bold text-xl mb-2 text-white">🏆 Hackathon Ganado</h3>
+        <p class="text-gray-300">Primer lugar en competencia blockchain nacional</p>
+      </div>
+    </div>
+
+    <!-- Evento Workshop -->
+    <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg">
+      <div class="aspect-video bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+        <Icon name="mdi:school" class="size-16 text-white" />
+      </div>
+      <div class="p-4">
+        <h3 class="font-bold text-xl mb-2 text-white">📚 Workshops</h3>
+        <p class="text-gray-300">Talleres prácticos de desarrollo blockchain</p>
+      </div>
+    </div>
+
+    <!-- Evento Networking -->
+    <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg">
+      <div class="aspect-video bg-gradient-to-br from-green-500 to-teal-600 flex items-center justify-center">
+        <Icon name="mdi:account-group" class="size-16 text-white" />
+      </div>
+      <div class="p-4">
+        <h3 class="font-bold text-xl mb-2 text-white">🤝 Networking</h3>
+        <p class="text-gray-300">Eventos de networking con profesionales crypto</p>
+      </div>
+    </div>
+
+    <!-- Competencias -->
+    <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg">
+      <div class="aspect-video bg-gradient-to-br from-red-500 to-pink-600 flex items-center justify-center">
+        <Icon name="mdi:gamepad-variant" class="size-16 text-white" />
+      </div>
+      <div class="p-4">
+        <h3 class="font-bold text-xl mb-2 text-white">⚡ Coding Challenges</h3>
+        <p class="text-gray-300">Desafíos de programación y competencias</p>
+      </div>
+    </div>
+
+    <!-- Proyectos -->
+    <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg">
+      <div class="aspect-video bg-gradient-to-br from-purple-500 to-indigo-600 flex items-center justify-center">
+        <Icon name="mdi:rocket-launch" class="size-16 text-white" />
+      </div>
+      <div class="p-4">
+        <h3 class="font-bold text-xl mb-2 text-white">🚀 Proyectos</h3>
+        <p class="text-gray-300">Desarrollo de DApps y soluciones blockchain</p>
+      </div>
+    </div>
+
+    <!-- Certificaciones -->
+    <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg">
+      <div class="aspect-video bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center">
+        <Icon name="mdi:certificate" class="size-16 text-white" />
+      </div>
+      <div class="p-4">
+        <h3 class="font-bold text-xl mb-2 text-white">📜 Certificaciones</h3>
+        <p class="text-gray-300">Programas de certificación en blockchain</p>
+      </div>
+    </div>
   </div>
 </ContentSection>
